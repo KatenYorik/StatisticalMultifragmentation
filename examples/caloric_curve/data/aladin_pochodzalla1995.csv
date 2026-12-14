@@ -1,0 +1,33 @@
+# J. Pochodzalla et al. (ALADIN), Phys. Rev. Lett. 75 (1995) 1040, fig. 2: T_HeLi = 16/ln(2.18 R) vs <E0>/<A0>.
+# Digitized from the raster figure: marker centres by disc convolution, markers hidden by others by eye (+-0.1 MeV);
+# T_lo, T_hi - error bar ends where they are legible.
+# AuAu600: 197Au + 197Au at 600 A MeV (spectators); light_ions_30_84: 12C, 18O + natAg, 197Au at 30-84 A MeV;
+# NeTa8: 22Ne + 181Ta at 8 A MeV.
+set,E_per_A,T_HeLi,T_lo,T_hi
+AuAu600,2.23,4.67,,
+AuAu600,2.80,5.05,,5.80
+AuAu600,3.38,4.60,,
+AuAu600,4.06,4.50,,
+AuAu600,4.34,4.56,,
+AuAu600,4.57,4.85,4.41,5.02
+AuAu600,5.51,4.68,4.19,
+AuAu600,5.55,4.82,,
+AuAu600,6.41,4.89,4.53,
+AuAu600,6.93,5.46,5.34,5.78
+AuAu600,7.10,5.12,4.35,
+AuAu600,7.60,5.06,4.83,
+AuAu600,8.75,5.24,5.00,5.42
+AuAu600,9.14,5.66,5.12,6.04
+AuAu600,9.85,5.40,,
+AuAu600,11.49,6.60,6.40,6.74
+AuAu600,13.12,7.28,6.80,7.51
+AuAu600,15.04,9.08,8.93,9.58
+light_ions_30_84,1.13,3.89,,
+light_ions_30_84,1.58,3.88,,
+light_ions_30_84,1.93,5.09,,5.44
+light_ions_30_84,2.93,5.55,,
+light_ions_30_84,2.97,5.18,4.67,5.76
+light_ions_30_84,3.40,4.81,4.51,
+light_ions_30_84,5.27,5.08,,
+light_ions_30_84,6.66,5.19,,
+NeTa8,0.75,3.05,,

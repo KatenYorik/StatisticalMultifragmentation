@@ -1,0 +1,10 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(Geant4 @Geant4_VERSION_MAJOR@.@Geant4_VERSION_MINOR@)
+
+set(StatisticalMultifragmentation_GEANT4_DECAY @SMM_GEANT4_DECAY@)
+
+include("${CMAKE_CURRENT_LIST_DIR}/StatisticalMultifragmentationTargets.cmake")
+
+check_required_components(StatisticalMultifragmentation)
